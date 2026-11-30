@@ -239,7 +239,7 @@ module axi_lite_cdc_src_intf #(
   // synchronous slave port - clocked by `src_clk_i`
   input  logic                src_clk_i,
   input  logic                src_rst_ni,
-  AXI_BUS.Slave               src,
+  AXI_LITE.Slave               src,
   // asynchronous master port
   AXI_LITE_ASYNC_GRAY.Master  dst
 );
